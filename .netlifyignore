@@ -1,0 +1,3 @@
+.claude
+
+# This folder contains CometChat skill documentation and should not be included in Netlify builds.
